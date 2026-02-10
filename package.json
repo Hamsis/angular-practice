@@ -1,0 +1,14 @@
+{
+  "name": "vplus-practice",
+  "version": "1.0.0",
+  "description": "Angular 17.3.12 app with Express.js 5.1.0 API",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "cd frontend && npm start",
+    "server": "cd backend && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
