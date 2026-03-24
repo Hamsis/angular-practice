@@ -7,8 +7,13 @@ import { environment } from '../environments/environment';
   standalone: true,
   imports: [CommonModule],
   template: `
+    <header class="app-header">
+      <h1>Checkout my new header!</h1>
+      <p>Full-Stack development with Angular & Express</p>
+    </header>  
+  
     <div class="container">
-      <h1>Welcome to VPlus Practice App</h1>
+      <h1>Welcome to MPlus Practice App</h1>
       <p>Angular {{ angularVersion }} with Express API</p>
       
       <section class="api-section">
@@ -29,6 +34,27 @@ import { environment } from '../environments/environment';
     </div>
   `,
   styles: [`
+    .app-header {
+      background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+
+    .app-header h1 {
+      color: white;
+      margin: 0 0 0.5rem 0;
+      font-size: 2rem;
+    }
+
+    .app-header p {
+      color: rgba(255,255,255,0.9);
+      margin: 0;
+      font-size: 1.1rem;
+    }
+    
     .container {
       max-width: 800px;
       margin: 2rem auto;
